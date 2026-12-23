@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0c" />
+  <meta name="robots" content="noindex" />
+  <title>Page not found — Saad Ullah</title>
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./images/favicon.png" />
+  <link rel="stylesheet" href="./index.css" />
+  <style>
+    .notfound {
+      min-height: 100vh;
+      display: grid;
+      align-content: center;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    .notfound::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: 10% 10% auto auto;
+      width: 50rem;
+      height: 36rem;
+      background:
+        radial-gradient(closest-side at 35% 40%, rgba(168, 155, 255, 0.22), transparent),
+        radial-gradient(closest-side at 65% 60%, rgba(245, 154, 195, 0.14), transparent);
+      filter: blur(20px);
+    }
+
+    .notfound__code {
+      font-family: var(--font-serif);
+      font-size: clamp(6rem, 4rem + 10vw, 12rem);
+      line-height: 1;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .notfound h1 {
+      font-family: var(--font-serif);
+      font-size: var(--fs-h2);
+      margin-top: var(--s-2);
+    }
+
+    .notfound p:not(.notfound__code) {
+      max-width: var(--measure);
+      margin-top: var(--s-3);
+      font-size: var(--fs-lg);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="notfound">
+    <div class="container">
+      <p class="notfound__code" aria-hidden="true">404</p>
+      <h1>This page wandered off.</h1>
+      <p>The link may be broken or the page may have moved. Everything else is right where you left it.</p>
+      <div class="hero__actions">
+        <a href="./" class="btn btn--primary">Back to home</a>
+        <a href="./#work" class="btn btn--quiet">See my work</a>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>

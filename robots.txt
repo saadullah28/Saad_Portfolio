@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_unused-assets/
+
+# TODO: once the site is live, add a sitemap line, e.g.
+# Sitemap: https://saadullah28.github.io/sitemap.xml
