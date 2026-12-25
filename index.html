@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0c" />
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./images/favicon.png" />
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+
+  <title>Saad Ullah — Android Developer</title>
+  <meta name="description"
+    content="Saad Ullah is an Android developer in Islamabad–Rawalpindi, Pakistan, with 4+ years building Kotlin apps with MVVM, Hilt, Jetpack and Firebase — from parental controls to AI-powered photo and video products." />
+
+  <!-- TODO: set to the live URL, then make og:image / og:url absolute (https://…/images/og-image.jpg) -->
+  <!-- <link rel="canonical" href="https://saadullah28.github.io/" /> -->
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saad Ullah — Android Developer" />
+  <meta property="og:description" content="Android developer building fast, reliable Kotlin apps — from first commit to Play Store release." />
+  <meta property="og:image" content="./images/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saad Ullah",
+    "jobTitle": "Android Developer",
+    "worksFor": { "@type": "Organization", "name": "Mobify" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Rawalpindi", "addressCountry": "PK" },
+    "email": "mailto:saadullah0128@gmail.com",
+    "knowsAbout": ["Android", "Kotlin", "Java", "MVVM", "Hilt", "Jetpack", "WorkManager", "Firebase", "Mapbox", "Google Play Billing"],
+    "sameAs": [
+      "https://www.linkedin.com/in/saad-ullah-7a740b1a6/",
+      "https://github.com/saadullah28",
+      "https://x.com/SaadUllah_28"
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="./fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="index.css" />
+  <script>
+    document.documentElement.classList.add('js');
+    /* Safety net: if index.js never runs, show everything instead of a blank page */
+    setTimeout(function () { if (!window.revealReady) document.documentElement.classList.remove('js'); }, 1500);
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ***** Navigation ***** -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#top" class="nav__brand" aria-label="Saad Ullah — home">Saad Ullah</a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+
+      <ul class="nav__items" id="navMenu">
+        <li><a href="#work" class="nav__link">Work</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ***** Hero ***** -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <a href="#contact" class="status">
+          <span class="status__dot" aria-hidden="true"></span>
+          Open to new opportunities
+        </a>
+        <p class="eyebrow">Android Developer · Rawalpindi, Pakistan</p>
+        <h1 class="hero__title">
+          I build Android apps that feel <em>effortless</em> — and hold up in production.
+        </h1>
+        <p class="hero__lede">
+          Kotlin developer shipping consumer apps for 4+ years. Currently building AI features at Mobify.
+        </p>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary">View selected work</a>
+          <a href="./Saad%20Ullah_Resume.pdf" class="btn btn--quiet" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <dl class="stats">
+          <div class="stats__item">
+            <dt>Years in Android</dt>
+            <dd>4+</dd>
+          </div>
+          <div class="stats__item">
+            <dt>Apps built</dt>
+            <dd>11</dd>
+          </div>
+          <div class="stats__item">
+            <dt>Studios &amp; clients</dt>
+            <dd>4</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="container logos">
+        <p class="logos__label">Worked with</p>
+        <ul class="logos__list">
+          <li><img src="./images/mobify_logo.webp" alt="Mobify" width="608" height="189" /></li>
+          <li><img src="./images/apero_logo_new.png" alt="Apero Vietnam" width="414" height="80" /></li>
+          <li><img src="./images/jas_logo.png" alt="Join App Studio" width="3981" height="1080" /></li>
+          <li><img src="./images/devsky_logo.png" alt="Devsky" width="127" height="23" /></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ***** Selected Work ***** -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">01 — Selected work</p>
+          <h2 class="section__title">Products I've designed &amp; built</h2>
+        </header>
+
+        <!-- TODO: add Play Store / GitHub links and real metrics (downloads, rating, crash-free %) to each case study -->
+
+        <article class="case tone-violet reveal">
+          <div class="case__media case__media--store">
+            <img src="./images/carely-3.webp" alt="Carely live location tracking screen" loading="lazy" width="333" height="592" />
+            <img src="./images/carely-1.webp" alt="Carely safe zones (geofence) screen" loading="lazy" width="333" height="592" />
+            <img src="./images/carely-2.webp" alt="Carely screen time dashboard" loading="lazy" width="333" height="592" />
+            <img src="./images/carely-4.webp" alt="Carely app locker screen" loading="lazy" width="333" height="592" />
+          </div>
+          <div class="case__body">
+            <p class="case__meta">Family safety · Parental control</p>
+            <h3 class="case__title">Carely</h3>
+            <p>Pairs a parent's phone with a child's to keep screen time, apps and location in check.</p>
+            <ul class="chips" aria-label="Features">
+              <li>Screen-time limits</li><li>App locker</li><li>Live location</li><li>Safe zones</li><li>SOS alerts</li><li>Rewards</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Modules</dt><dd>13</dd></div>
+              <div><dt>Sync</dt><dd>Real-time</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Kotlin</li><li>Hilt</li><li>Firestore</li><li>Cloud Functions</li><li>FCM</li><li>WorkManager</li><li>Play Billing</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case case--flip tone-green reveal">
+          <div class="case__media case__media--store">
+            <img src="./images/muslim-pocket-1.webp" alt="Muslim Pocket home screen with next prayer, Qibla, mosques and dua of the day" loading="lazy" width="333" height="592" />
+            <img src="./images/muslim-pocket-2.webp" alt="Muslim Pocket prayer times with Jamaat schedule and adhan alerts" loading="lazy" width="333" height="592" />
+            <img src="./images/muslim-pocket-3.webp" alt="Muslim Pocket digital tasbeeh counter" loading="lazy" width="333" height="592" />
+            <img src="./images/muslim-pocket-4.webp" alt="Muslim Pocket duas and supplications library with audio" loading="lazy" width="333" height="592" />
+          </div>
+          <div class="case__body">
+            <p class="case__meta">Lifestyle · Location &amp; sensors</p>
+            <h3 class="case__title">Muslim Pocket</h3>
+            <p>An everyday companion for prayer, Qibla, duas and Ramadan.</p>
+            <ul class="chips" aria-label="Features">
+              <li>Prayer times</li><li>Adhan alerts</li><li>Qibla compass</li><li>Nearby mosques</li><li>Duas &amp; audio</li><li>Tasbeeh</li><li>Hijri date</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Prayer times</dt><dd>On-device</dd></div>
+              <div><dt>Qibla</dt><dd>Sensor-based</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Kotlin</li><li>Mapbox</li><li>Play Location</li><li>Realtime DB</li><li>Remote Config</li><li>Crashlytics</li><li>Play Billing</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case tone-rose reveal">
+          <div class="case__media case__media--phones">
+            <img src="./images/viral_me_1.webp" alt="ViralMe AI tools screen" loading="lazy" width="540" height="1218" />
+            <img src="./images/viral_me_2.webp" alt="ViralMe home screen with trending AI templates" loading="lazy" width="540" height="1218" />
+            <img src="./images/viral_me_3.webp" alt="ViralMe saved projects screen" loading="lazy" width="540" height="1218" />
+          </div>
+          <div class="case__body">
+            <p class="case__meta">AI · Photo &amp; Video</p>
+            <h3 class="case__title">ViralMe</h3>
+            <p>Turns everyday photos and videos into trend-ready content.</p>
+            <ul class="chips" aria-label="Features">
+              <li>Face swap</li><li>AI video</li><li>Photo restore</li><li>Colorize</li><li>Trending templates</li>
+            </ul>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Kotlin</li><li>Firebase</li><li>AI/ML</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case case--flip tone-amber reveal">
+          <div class="case__media">
+            <img src="./images/toonify.webp" alt="Toonify AI app screens" loading="lazy" width="1000" height="600" />
+          </div>
+          <div class="case__body">
+            <p class="case__meta">AI · Imaging</p>
+            <h3 class="case__title">Toonify AI</h3>
+            <p>Photo-to-cartoon styles, plus AI editing tools in one flow.</p>
+            <ul class="chips" aria-label="Features">
+              <li>Cartoon styles</li><li>AI enhancer</li><li>Background remover</li>
+            </ul>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Kotlin</li><li>Firebase</li><li>AI/ML</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case tone-sky reveal">
+          <div class="case__media">
+            <img src="./images/edge.webp" alt="Edge Lighting and Always On Display app screens" loading="lazy" width="1000" height="600" />
+          </div>
+          <div class="case__body">
+            <p class="case__meta">Personalization · Custom graphics</p>
+            <h3 class="case__title">Edge Lighting &amp; Always On Display</h3>
+            <p>Custom edge-lighting animations and AOD clocks, drawn on Canvas.</p>
+            <ul class="chips" aria-label="Features">
+              <li>Light designs</li><li>Notch styles</li><li>Digital clocks</li><li>Analog clocks</li>
+            </ul>
+            <ul class="tags" aria-label="Tech stack">
+              <li>Kotlin</li><li>Android Canvas</li><li>Firebase</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case case--flip tone-gold reveal">
+          <div class="case__media case__media--grid">
+            <img src="./images/hajj1.webp" alt="Al-Haram Journey website home page" loading="lazy" width="1400" height="695" />
+            <img src="./images/hajj2.webp" alt="Al-Haram Journey partner directory" loading="lazy" width="1400" height="695" />
+            <img src="./images/hajj3.webp" alt="Al-Haram Journey website section" loading="lazy" width="1400" height="697" />
+            <img src="./images/hajj4.webp" alt="Al-Haram Journey group registration" loading="lazy" width="1400" height="697" />
+          </div>
+          <div class="case__body">
+            <p class="case__meta">Web · Client project</p>
+            <h3 class="case__title">Al-Haram Journey</h3>
+            <p>Website for a Hajj and Umrah travel company.</p>
+            <ul class="chips" aria-label="Features">
+              <li>Brand identity</li><li>Partner directory</li><li>Group registration</li>
+            </ul>
+            <ul class="tags" aria-label="Tech stack">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li>
+            </ul>
+            <a href="https://saadullah28.github.io/Hajj2027/" class="link-arrow" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <div class="more reveal">
+          <h3 class="more__title">More projects</h3>
+          <ul class="more__grid">
+            <li class="mini tone-sky">
+              <span class="mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+              <span class="mini__name">Mechsaz</span>
+              <span class="mini__desc">Drivers meet nearby mechanics</span>
+              <span class="mini__stack">Java · Firebase · Maps</span>
+            </li>
+            <li class="mini tone-violet">
+              <span class="mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span>
+              <span class="mini__name">QR &amp; Barcode</span>
+              <span class="mini__desc">Create, scan and share codes</span>
+              <span class="mini__stack">Kotlin · Room</span>
+            </li>
+            <li class="mini tone-green">
+              <span class="mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h6"/></svg></span>
+              <span class="mini__name">Six Kalima &amp; Dua</span>
+              <span class="mini__desc">Recitation and translations</span>
+              <span class="mini__stack">Kotlin · Firebase</span>
+            </li>
+            <li class="mini tone-gold">
+              <span class="mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12l18-8-6 17-3-7zM12 14l3-3"/></svg></span>
+              <span class="mini__name">Hajj &amp; Umrah Booking</span>
+              <span class="mini__desc">Packages with in-app checkout</span>
+              <span class="mini__stack">Kotlin · Payments</span>
+            </li>
+            <li class="mini tone-rose">
+              <span class="mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3l4 4M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2.1-5.1L21 3M14 14l7 7"/></svg></span>
+              <span class="mini__name">Tailor Size</span>
+              <span class="mini__desc">Orders for tailors and customers</span>
+              <span class="mini__stack">Kotlin · Firebase</span>
+            </li>
+            <li class="mini tone-amber">
+              <span class="mini__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg></span>
+              <span class="mini__name">Invitation Card Maker</span>
+              <span class="mini__desc">Event cards from templates</span>
+              <span class="mini__stack">Kotlin · Canvas</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ***** Experience ***** -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">02 — Experience</p>
+          <h2 class="section__title">Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl reveal is-current">
+            <div class="tl__logo"><img src="./images/mobify_logo.webp" alt="Mobify" width="608" height="189" loading="lazy" /></div>
+            <div class="tl__body">
+              <p class="tl__dates">Sep 2024 — Present</p>
+              <h3 class="tl__title">Android Developer · Mobify</h3>
+              <ul class="chips chips--sm"><li>AI features</li><li>End-to-end apps</li><li>Apero client lead</li></ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__logo"><img src="./images/jas_logo.png" alt="Join App Studio" width="3981" height="1080" loading="lazy" /></div>
+            <div class="tl__body">
+              <p class="tl__dates">Jul 2024 — Sep 2024</p>
+              <h3 class="tl__title">Android Developer · Join App Studio</h3>
+              <ul class="chips chips--sm"><li>Live apps</li><li>New builds</li></ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__logo"><img src="./images/devsky_logo.png" alt="Devsky" width="127" height="23" loading="lazy" /></div>
+            <div class="tl__body">
+              <p class="tl__dates">Aug 2022 — Apr 2024</p>
+              <h3 class="tl__title">Android Developer · Devsky</h3>
+              <ul class="chips chips--sm"><li>Concept to release</li><li>Performance</li><li>Crash reduction</li></ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__logo tl__logo--text" aria-hidden="true">2020</div>
+            <div class="tl__body">
+              <p class="tl__dates">2020 — 2022</p>
+              <h3 class="tl__title">Teaching &amp; technical writing</h3>
+              <ul class="chips chips--sm"><li>Web dev instructor</li><li>Database design</li><li>Tech docs</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ***** Skills ***** -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">03 — Skills</p>
+          <h2 class="section__title">Toolkit</h2>
+        </header>
+
+        <div class="skillgrid reveal">
+          <section class="skill tone-violet">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span>Languages</h3>
+            <ul class="chips"><li>Kotlin</li><li>Java</li><li>SQL</li></ul>
+          </section>
+          <section class="skill tone-rose">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></span>Architecture</h3>
+            <ul class="chips"><li>MVVM</li><li>Multi-module</li><li>Hilt DI</li><li>Clean code</li><li>CI</li></ul>
+          </section>
+          <section class="skill tone-green">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 17a9 9 0 0 1 14 0M8 8l-2-3M16 8l2-3M9 13h.01M15 13h.01"/></svg></span>Jetpack</h3>
+            <ul class="chips"><li>Coroutines</li><li>LiveData</li><li>Navigation</li><li>Room</li><li>DataStore</li><li>WorkManager</li></ul>
+          </section>
+          <section class="skill tone-sky">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 2h10v20H7zM11 18h2"/></svg></span>Platform</h3>
+            <ul class="chips"><li>Foreground services</li><li>Exact alarms</li><li>UsageStats</li><li>Sensors</li><li>Canvas</li></ul>
+          </section>
+          <section class="skill tone-amber">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20l3-16 4 7 2-4 5 13zM5 20l7-4 7 4"/></svg></span>Firebase</h3>
+            <ul class="chips"><li>Auth</li><li>Firestore</li><li>Realtime DB</li><li>Functions</li><li>FCM</li><li>Crashlytics</li></ul>
+          </section>
+          <section class="skill tone-gold">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span>Maps &amp; location</h3>
+            <ul class="chips"><li>Google Maps</li><li>Mapbox</li><li>Play Location</li><li>OpenStreetMap</li></ul>
+          </section>
+          <section class="skill tone-violet">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></svg></span>Monetization</h3>
+            <ul class="chips"><li>Play Billing</li><li>AdMob</li><li>UMP consent</li></ul>
+          </section>
+          <section class="skill tone-rose">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></span>AI</h3>
+            <ul class="chips"><li>AI imaging</li><li>Enhancement</li><li>BG removal</li><li>AI agents</li></ul>
+          </section>
+          <section class="skill tone-sky">
+            <h3 class="skill__head"><span class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>Tools</h3>
+            <ul class="chips"><li>Retrofit</li><li>Glide</li><li>Git</li><li>Android Studio</li></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ***** About ***** -->
+    <section class="section" id="about">
+      <div class="container about">
+        <figure class="about__photo reveal">
+          <img src="./images/saad.webp" alt="Portrait of Saad Ullah" loading="lazy" width="1200" height="900" />
+        </figure>
+
+        <div class="about__text reveal">
+          <p class="section__index">04 — About</p>
+          <h2 class="section__title">A little about me</h2>
+          <p>
+            I care about the details users feel but rarely notice: fast launches, smooth scrolling and
+            apps that don't crash. I like owning a feature from first conversation to Play Store release.
+          </p>
+          <ul class="traits">
+            <li class="tone-violet"><strong>Fast</strong><span>Quick launches</span></li>
+            <li class="tone-green"><strong>Stable</strong><span>Crash-free focus</span></li>
+            <li class="tone-amber"><strong>End to end</strong><span>Idea to release</span></li>
+          </ul>
+          <p class="about__courses">Learning: <em>AI For Everyone</em> · <em>Intro to IoT &amp; Embedded Systems</em></p>
+          <a href="./Saad%20Ullah_Resume.pdf" class="link-arrow" target="_blank" rel="noopener">Download résumé (PDF) <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ***** Contact ***** -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal">
+        <p class="section__index">05 — Contact</p>
+        <h2 class="contact__title">Have an app in mind?<br /><em>Let's talk.</em></h2>
+        <p class="contact__lede">Email or WhatsApp is the quickest way to reach me.</p>
+
+        <div class="contact__email">
+          <a href="mailto:saadullah0128@gmail.com" class="contact__address">saadullah0128@gmail.com</a>
+          <button type="button" class="copy-btn" id="copyEmail" data-copy="saadullah0128@gmail.com">Copy</button>
+        </div>
+
+        <div class="hero__actions">
+          <a href="mailto:saadullah0128@gmail.com" class="btn btn--primary">Email me</a>
+          <a href="https://wa.me/923365404269" class="btn btn--quiet" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ***** Footer ***** -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year">2026</span> Saad Ullah</p>
+      <ul class="footer__links">
+        <li><a href="https://www.linkedin.com/in/saad-ullah-7a740b1a6/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/saadullah28" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/SaadUllah_28" target="_blank" rel="noopener">X</a></li>
+        <li><a href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+
+</html>
